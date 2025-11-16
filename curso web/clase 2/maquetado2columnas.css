@@ -1,0 +1,19 @@
+/* Esta seleccion es por nombre de etiqueta, para comentar
+div{
+    display: flex;
+    gap: 20px;
+    esto es para ternerlo de manera ordenada
+}
+*/
+/* Esta seleccion es por clase por eso se le pone un punto al principio*/
+.parrafos{
+    display: flex;
+    gap: 20px;
+
+
+
+}
+.Cursos{ 
+    display: flex;
+    gap: 20px;
+}

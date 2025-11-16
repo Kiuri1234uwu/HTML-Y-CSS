@@ -1,0 +1,30 @@
+.formulario .dato{
+    display: flex;
+    gap: 10px;
+    margin: 13px;
+}
+
+.formulario{
+    
+    width: max-content;
+    padding: 10px;
+    background-color: rgb(244, 173, 225);
+}
+
+.formulario{
+    color: blueviolet;
+    text-align: center;
+    font-family: "Arial";
+
+}
+.formulario .dato lable{
+    width: 35%;
+}
+
+.formulario .dato input{
+    width: 65%;
+}
+
+.formulario .dato textarea{
+    width: 65%;
+}

@@ -1,0 +1,60 @@
+*{
+    padding: 0px;
+    margin:  10px;
+}
+
+body{
+    background-color: url(../imagenes/barramenu3.jpg);
+}
+.menu{
+    display: flex;
+    justify-content: end; /* esto es para ordenar  horizontal si tengo bontones */
+    flex-direction: row; /* el row es para dirrecion de los elementos */
+    background-color: rgb(241, 175, 217);
+    background: url(../imagenes/barramenu3.jpg);
+    background-position: center; 
+    padding: 15px;
+    gap: 5px;
+}
+/* Todos los botones que esten dentro de .menu esten siendo seleccionados */
+.menu button{
+    padding: 8PX;
+    background-color: rgb(247, 148, 148);
+    border: 1px solid rgb(244, 87, 87);
+    color: black;
+    font-weight: bold; /* LETRA EN NEGRITA*/
+    font-family: "Arial"; /* TIPO DE LETRA*/
+    font-size: italic; /* LETRA EN DIAGONAL*/
+    text-decoration: underline; /* LINEA DEBAJO DEL TEXTO*/
+    cursor: pointer; /* ESTO ES PARA TENER LA MANITA DEL CURSOR AL PASAR POR ENCIMA*/
+    border-radius: 5px; /* ESTO ES PARA REDONDEAR*/
+    transition: 0.5s; /* ESTO ES PARA LA TRANSICION EN EL EFECTO HOVER*/
+}
+
+.menu button:hover{ /* ESTO ES PARA CUANDO PASAER EL CURSOR SOBRE EL BOTON, CAMNBIEN EL COLOR DE LETRA*/
+    background-color: rgb(248, 118, 66);
+    border: 2px solid rgb(240, 76, 76);
+}
+
+.otaku{
+    height: 500px;
+    border: 2px solid rgb(255, 0, 132);
+    display: flex;
+    
+}
+
+.otaku .Productos{
+    border: 2px solid rgb(239, 96, 13);
+    width: 70%;
+    display: flex;
+    
+}
+
+.otaku .Videojuegos{
+    border: 2px solid olivedrab;
+    width: 30%;
+    display: flex;
+    
+
+}
+

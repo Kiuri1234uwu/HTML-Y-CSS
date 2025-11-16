@@ -1,0 +1,29 @@
+.static{
+    position: static;
+    background-color: blue;
+    color: #fff;
+}
+
+.relative{
+    position: relative;
+    background-color: green;
+    color: #fff;
+}
+
+.fixed{
+    position: fixed;
+    background-color: red;
+    color: #fff;
+}
+
+.absolute{
+    position: absolute;
+    background-color: yellow;
+    color: #fff;
+}
+
+.flex{
+    position: flex;
+    background-color: purple;
+    color: #fff;
+}
